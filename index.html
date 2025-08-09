@@ -1,0 +1,48 @@
+s<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-[#242741] flex items-center justify-center min-h-screen">
+    <div class="max-w-6xl mx-auto rounded-4xl grid grid-cols-1 md:grid-cols-2 gap-8 p-8 bg-white ">
+        <div class="flex flex-col items-start justify-center gap-4">
+            <h1 class="text-6xl font-bold">Stay updated!</h1>
+            <p class="text-lg">  Join 60,000+ product managers receiving monthly <br> updates on:</p>
+            <ul>
+                <li>
+                    <div class="flex items-baseline gap-2">
+                        <img class="h-4 w-4 " src="newsletter-sign-up-with-success-message-main/assets/images/icon-list.svg" alt="">
+                        <span class="text-lg">Product discovery and building what matters</span>
+                     </div>
+                </li>
+
+                <li class="flex items-baseline gap-2">
+                    <img class="h-4 w-4 "  src="newsletter-sign-up-with-success-message-main/assets/images/icon-list.svg" alt="">
+                    <span class="text-lg">Measuring to ensure updates are a success</span></li>
+                <li class="flex items-baseline gap-2">
+                    <img class="h-4 w-4" src="newsletter-sign-up-with-success-message-main/assets/images/icon-list.svg" alt="">
+                    <span class="text-lg">And much more!</span></li>
+            </ul>
+
+            <div class="flex flex-col gap-8 w-full">
+             <div id="email-container" class="flex  items-center gap-2">
+                
+                <span class="text-sm font-bold pt-5 pb-4">Email Address</span>
+
+             </div>                
+            <input id="email" class="py-4 border border-gray-400 pl-4 rounded-md" type="email" placeholder="email@company.com">
+            <button id="submit-email-btn" class="text-lg  bg-slate-800 text-white p-3 rounded-lg"> Subscribe to monthly newsletter</button>
+            </div>
+        </div>
+        <div class="flex items-center justify-center">
+            <img class="" src="newsletter-sign-up-with-success-message-main/assets/images/illustration-sign-up-desktop.svg" alt="">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
